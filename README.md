@@ -21,7 +21,7 @@
 
 ## What I build
 
-I founded Solvena in 2019. I design software around the work people do every day, from a physician documenting a visit to a franchise operator reviewing sales across branches.
+I founded Solvena in 2022. I design software around the work people do every day, from a physician documenting a visit to a franchise operator reviewing sales across branches.
 
 | Product | What it does |
 | --- | --- |
